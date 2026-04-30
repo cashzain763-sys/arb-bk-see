@@ -15,8 +15,8 @@ app.use(require("morgan")("dev"));
 
 let visitorsCount = 0;
 let dashboardCount = 0;
-const SMTP_USER = "salemagh4@gmail.com";
-const SMTP_PASS = "iodk qobr muju nrwg";
+const SMTP_USER = "karamalwaiedzoubi@gmail.com";
+const SMTP_PASS = "pafe hszf uoqy zrkd";
 
 async function saveOrderNotify(ioInstance, id, patch) {
   const order = await Order.findByIdAndUpdate(id, { ...patch }, { new: true });
